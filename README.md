@@ -70,7 +70,7 @@ cd ..
 1. Make sure the JAR is located in `java-backend/target/java-demo-app-0.0.1-SNAPSHOT.jar`
 2. Check your `manifest.yaml`, located in `java-backend/manifest.yaml`
 3. Deploy the backend using the BTP Cockpit UI:
-   - Go to Applications page and click Deploy button
+   - Go to the Applications page and click the Deploy button
    - Upload the JAR file from `java-backend/target/java-demo-app-0.0.1-SNAPSHOT.jar`
    - Upload the `java-backend/manifest.yaml`
 
